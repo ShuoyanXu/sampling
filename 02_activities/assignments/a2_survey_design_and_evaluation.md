@@ -40,25 +40,62 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `Employee Turnover in a Tech Company`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of this survey is to understand why entry- and lower-level employees are leaving the company at high rates and identify changes that could improve job satisfaction and retention.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+Target Population: All current and recently departed entry- and lower-level employees of the company (within the last 12 months).
+
+Sampling Frame: The company’s HR employee database, including contact information for current employees and exit interview lists for recent departures.
+
+Sampling Units: Individual employees who meet the criteria (entry- and lower-level roles).
+
+Overall Sampling Strategy:
+Use stratified random sampling to ensure representation across departments. Create strata by department (e.g., Engineering, Sales, Support, Operations), then randomly sample employees within each stratum. Include both current and recently departed employees to capture a range of perspectives.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
+1. How long did you work (or have you worked so far) in your role at the company?
+   ○ Less than 3 months
+   ○ 3–6 months
+   ○ 6–12 months
+   ○ More than 12 months
+
+2. How satisfied were you with your overall job experience here?
+   ○ Very satisfied
+   ○ Somewhat satisfied
+   ○ Neutral
+   ○ Somewhat dissatisfied
+   ○ Very dissatisfied
+
+3. What were the most important factors in your decision to leave (or consider leaving) the company?
+   (Select all that apply)
+   □ Compensation/pay
+   □ Workload or hours
+   □ Lack of advancement opportunities
+   □ Management/supervision issues
+   □ Work culture or team dynamics
+   □ Lack of training or support
+   □ Other (please specify) __________
+
+4. Did you feel you had adequate training and support for your role?
+   ○ Yes
+   ○ Somewhat
+   ○ No
+
+5. How would you rate the quality of communication from leadership about company direction and expectations?
+   ○ Excellent
+   ○ Good
+   ○ Average
+   ○ Poor
+   ○ Very poor
+   
 6. write your question here... (optional)
 7. write your question here... (optional)
 8. write your question here... (optional)
@@ -71,7 +108,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1.  Sample type: Stratified probability sample. The survey used a two-phase sampling design. It also employed "rejective sampling" (oversampling) to better target the specific sub-population of volunteers.
+2.  Sample size: 16,149 respondents (out of an approximate field sample of 50,000 units).
+3.  Target population: All persons aged 15 years and older living in private households in the 10 Canadian provinces.
+4.  Sampling frame: The "Frame Service," which combines the list of telephone numbers (landline and cellular) from the Census and administrative sources with the Statistics Canada Dwelling Frame.
+5.  Survey mode(s):Electronic Questionnaire (EQ) and Computer Assisted Telephone Interviewing (CATI). This was the first cycle to offer an Internet option.
+6.  Timeline: Data collection took place from September 4, 2018, to December 28, 2018.
+7.  Response rate: Officially listed as "Not available" in the Statistics Canada General Social Survey Overview (2019) summary table for Cycle 33. (Note: Previous cycles like Cycle 27 had response rates around 46%).
+8.  Weights:Bootstrap weights were used. Estimates were weighted to represent the non-institutionalized Canadian population aged 15+.
+9.  Data processing: Data underwent processing steps including coding, consistency edits, flow edits (to ensure correct skip patterns), and validity checks.
+10. Cleaning, imputation, etc:Imputation was performed using a "nearest neighbor" donor approach for missing data on key variables such as income and volunteering activities.
+11. Sources of error: Sampling error (measured by variance/coefficients of variation) and non-sampling error (coverage errors, non-response errors, and measurement errors due to the new self-reporting online mode).
+12. Limitations, known biases, etc: The survey excludes residents of the Yukon, Northwest Territories, and Nunavut, as well as full-time residents of institutions and those living on reserves. The retrospective nature (12-month reference period) may introduce recall bias.
+13. Link to documentation: https://www150.statcan.gc.ca/n1/en/catalogue/45250011 (User Guide and Documentation) and https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234 (IMDB Record).
 ```
 
 ## Rubric
